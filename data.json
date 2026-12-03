@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-02",
-  "lastUpdated": "2026-12-02",
+  "version": "2026-12-03",
+  "lastUpdated": "2026-12-03",
   "companies": [
     {
       "id": "1",
@@ -29,12 +29,18 @@
       "product": "AI-powered travel planning platform with real-time booking",
       "investors": "Amex Ventures, Capital One Ventures, United Airlines Ventures, Costanoa Ventures, Blackhorn Ventures",
       "metrics": {
-        "newsCount": 48,
+        "newsCount": 49,
         "newsRecency": "2026-03-01",
         "socialMentions": 45,
         "trafficGrowth": "+18%"
       },
       "news": [
+        {
+          "date": "2026-12-02",
+          "title": "Mindtrip Says Its New AI Agent Books Like a Traveler, Not a Bot",
+          "type": "product",
+          "source": "https://skift.com/2026/12/02/mindtrips-new-ai-agent-books-like-a-traveler-not-a-bot/"
+        },
         {
           "date": "2026-10-15",
           "title": "Mindtrip brings AI discovery to Norwegian destination organizations - PhocusWire",
@@ -272,7 +278,7 @@
       "website": "https://mindtrip.ai",
       "description": "Mindtrip是一个AI原生旅游平台，结合对话式AI与实时预订功能，提供端到端的旅行规划体验。",
       "isNew": false,
-      "lastUpdated": "2026-10-15"
+      "lastUpdated": "2026-12-03"
     },
     {
       "id": "2",
@@ -1500,12 +1506,18 @@
       "product": "30 Sundays Raises $6.7 Million Led by Bessemer Venture Partners to Expand AI-Powered Travel Platform - Indian Startup Times",
       "investors": "N/A",
       "metrics": {
-        "newsCount": 41,
+        "newsCount": 42,
         "newsRecency": "2026-07-21",
         "socialMentions": 5,
         "trafficGrowth": "待观察"
       },
       "news": [
+        {
+          "date": "2026-12-02",
+          "title": "Travel startup Away AI raises $1.1 million in seed round led by IndiaQuotient - The Economic Times",
+          "type": "product",
+          "source": "https://m.economictimes.com"
+        },
         {
           "date": "2026-11-30",
           "title": "ZentrumHub Acquires Techspian to Strengthen Its AI and Automation Capabilities in Travel Technology - Indian Startup Times",
@@ -1756,7 +1768,7 @@
       "website": "https://www.times.ai",
       "description": "30 Sundays Raises $6.7 Million Led by Bessemer Venture Partners to Expand AI-Powered Travel Platform - Indian Startup Times",
       "isNew": true,
-      "lastUpdated": "2026-11-30",
+      "lastUpdated": "2026-12-03",
       "_autoDiscovered": true,
       "founded": "2026-01-01"
     },
@@ -2574,12 +2586,24 @@
       "product": "Flight booking startup Away AI",
       "investors": "N/A",
       "metrics": {
-        "newsCount": 1,
+        "newsCount": 3,
         "newsRecency": "2026-12-01",
         "socialMentions": 5,
         "trafficGrowth": "待观察"
       },
       "news": [
+        {
+          "date": "2026-12-01",
+          "title": "Indian travel startup Away AI raises $1.1m in seed round - Tech in Asia",
+          "type": "product",
+          "source": "https://www.techinasia.com"
+        },
+        {
+          "date": "2026-12-02",
+          "title": "MGM CEO Bill Hornbuckle: U.S. Policy Is Driving Away Visitors",
+          "type": "product",
+          "source": "https://skift.com/2026/12/02/mgm-ceo-bill-hornbuckle-u-s-policy-is-driving-away-visitors/"
+        },
         {
           "date": "2026-12-01",
           "title": "Flight booking startup Away AI raises $1.1M - PhocusWire",
@@ -2590,7 +2614,7 @@
       "website": "https://www.away.ai",
       "description": "Flight booking startup Away AI",
       "isNew": true,
-      "lastUpdated": "2026-12-02",
+      "lastUpdated": "2026-12-03",
       "_autoDiscovered": true,
       "founded": "2026-01-01"
     }
