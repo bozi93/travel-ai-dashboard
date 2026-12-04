@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-03",
-  "lastUpdated": "2026-12-03",
+  "version": "2026-12-04",
+  "lastUpdated": "2026-12-04",
   "companies": [
     {
       "id": "1",
@@ -2046,12 +2046,18 @@
       "product": "AI-powered travel technology by Visa",
       "investors": "N/A",
       "metrics": {
-        "newsCount": 6,
+        "newsCount": 7,
         "newsRecency": "2026-02-07",
         "socialMentions": 5,
         "trafficGrowth": "待观察"
       },
       "news": [
+        {
+          "date": "2026-12-03",
+          "title": "China Extends Visa-Free Entry to 2028 as Long-Haul Visitors Become the Prize",
+          "type": "product",
+          "source": "https://skift.com/2026/12/03/china-extends-visa-free-entry-to-2028-as-long-haul-visitors-become-the-prize/"
+        },
         {
           "date": "2026-02-07",
           "title": "Visa launches Destinations. Yatra reconsiders Nasdaq. Travelport x Travelsoft. Hotels' AI race. - Web In Travel",
@@ -2092,7 +2098,7 @@
       "website": "https://www.visa.ai",
       "description": "AI-powered travel technology by Visa",
       "isNew": true,
-      "lastUpdated": "2026-10-29",
+      "lastUpdated": "2026-12-04",
       "_autoDiscovered": true,
       "founded": "2026-01-01"
     },
@@ -2586,12 +2592,18 @@
       "product": "Flight booking startup Away AI",
       "investors": "N/A",
       "metrics": {
-        "newsCount": 3,
+        "newsCount": 4,
         "newsRecency": "2026-12-01",
         "socialMentions": 5,
         "trafficGrowth": "待观察"
       },
       "news": [
+        {
+          "date": "2026-09-08",
+          "title": "Amsterdam founders launch Away.ai: an AI-based travel agent - Hospitality Net",
+          "type": "product",
+          "source": "https://www.hospitalitynet.org"
+        },
         {
           "date": "2026-12-01",
           "title": "Indian travel startup Away AI raises $1.1m in seed round - Tech in Asia",
@@ -2614,7 +2626,7 @@
       "website": "https://www.away.ai",
       "description": "Flight booking startup Away AI",
       "isNew": true,
-      "lastUpdated": "2026-12-03",
+      "lastUpdated": "2026-12-04",
       "_autoDiscovered": true,
       "founded": "2026-01-01"
     }
