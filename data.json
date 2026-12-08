@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-07",
-  "lastUpdated": "2026-12-07",
+  "version": "2026-12-08",
+  "lastUpdated": "2026-12-08",
   "companies": [
     {
       "id": "1",
@@ -1818,12 +1818,24 @@
       "product": "AI-powered travel technology by Tern",
       "investors": "N/A",
       "metrics": {
-        "newsCount": 19,
+        "newsCount": 21,
         "newsRecency": "2026-06-10",
         "socialMentions": 5,
         "trafficGrowth": "待观察"
       },
       "news": [
+        {
+          "date": "2026-12-08",
+          "title": "Minor Joins Uzbekistan’s Hotel Rush, With Central Asia in Its Sights",
+          "type": "product",
+          "source": "https://skift.com/2026/12/07/minor-joins-uzbekistans-hotel-rush-with-central-asia-in-its-sights/"
+        },
+        {
+          "date": "2026-12-08",
+          "title": "EU Splits Over Charging International Flights for Carbon",
+          "type": "product",
+          "source": "https://skift.com/2026/12/08/eu-splits-over-charging-international-flights-for-carbon/"
+        },
         {
           "date": "2026-11-26",
           "title": "Norse Atlantic Suspends Flights as Bankruptcy Looms",
@@ -1942,7 +1954,7 @@
       "website": "https://www.tern.ai",
       "description": "AI-powered travel technology by Tern",
       "isNew": true,
-      "lastUpdated": "2026-11-26",
+      "lastUpdated": "2026-12-08",
       "_autoDiscovered": true,
       "founded": "2026-01-01"
     },
