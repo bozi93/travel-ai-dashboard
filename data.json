@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-13",
-  "lastUpdated": "2026-12-13",
+  "version": "2026-12-15",
+  "lastUpdated": "2026-12-15",
   "companies": [
     {
       "id": "1",
@@ -2693,6 +2693,66 @@
       "description": "Trip planning startup Gaidly",
       "isNew": true,
       "lastUpdated": "2026-12-05",
+      "_autoDiscovered": true,
+      "founded": "2026-01-01"
+    },
+    {
+      "id": "auto-eebe0c92b488",
+      "name": "Mehman",
+      "type": "startup",
+      "location": "Unknown",
+      "stage": "Unknown",
+      "totalFunding": "N/A",
+      "product": "Travel tech startup Mehman.ai",
+      "investors": "N/A",
+      "metrics": {
+        "newsCount": 1,
+        "newsRecency": "2026-12-14",
+        "socialMentions": 5,
+        "trafficGrowth": "待观察"
+      },
+      "news": [
+        {
+          "date": "2026-12-14",
+          "title": "Travel tech startup Mehman.ai raises $100-K - Venture Intelligence News",
+          "type": "product",
+          "source": "https://news.ventureintelligence.com"
+        }
+      ],
+      "website": "https://www.mehman.ai",
+      "description": "Travel tech startup Mehman.ai",
+      "isNew": true,
+      "lastUpdated": "2026-12-15",
+      "_autoDiscovered": true,
+      "founded": "2026-01-01"
+    },
+    {
+      "id": "auto-3e0c2b08be63",
+      "name": "Heygo",
+      "type": "startup",
+      "location": "Unknown",
+      "stage": "Unknown",
+      "totalFunding": "N/A",
+      "product": "AI ski coach startup Heygo",
+      "investors": "N/A",
+      "metrics": {
+        "newsCount": 1,
+        "newsRecency": "2026-09-16",
+        "socialMentions": 5,
+        "trafficGrowth": "待观察"
+      },
+      "news": [
+        {
+          "date": "2026-09-16",
+          "title": "AI ski coach startup Heygo raises millions in angel funding - China Travel News",
+          "type": "product",
+          "source": "https://www.chinatravelnews.com"
+        }
+      ],
+      "website": "https://www.heygo.ai",
+      "description": "AI ski coach startup Heygo",
+      "isNew": true,
+      "lastUpdated": "2026-12-15",
       "_autoDiscovered": true,
       "founded": "2026-01-01"
     }
