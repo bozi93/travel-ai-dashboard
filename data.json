@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-15",
-  "lastUpdated": "2026-12-15",
+  "version": "2026-12-16",
+  "lastUpdated": "2026-12-16",
   "companies": [
     {
       "id": "1",
@@ -2064,12 +2064,18 @@
       "product": "AI-powered travel technology by Visa",
       "investors": "N/A",
       "metrics": {
-        "newsCount": 7,
+        "newsCount": 8,
         "newsRecency": "2026-02-07",
         "socialMentions": 5,
         "trafficGrowth": "待观察"
       },
       "news": [
+        {
+          "date": "2026-12-15",
+          "title": "Confused about visa rules? AI startup aims to ease global travel woes - ABS-CBN",
+          "type": "product",
+          "source": "https://www.abs-cbn.com"
+        },
         {
           "date": "2026-12-03",
           "title": "China Extends Visa-Free Entry to 2028 as Long-Haul Visitors Become the Prize",
@@ -2116,7 +2122,7 @@
       "website": "https://www.visa.ai",
       "description": "AI-powered travel technology by Visa",
       "isNew": true,
-      "lastUpdated": "2026-12-04",
+      "lastUpdated": "2026-12-16",
       "_autoDiscovered": true,
       "founded": "2026-01-01"
     },
