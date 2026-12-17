@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-16",
-  "lastUpdated": "2026-12-16",
+  "version": "2026-12-17",
+  "lastUpdated": "2026-12-17",
   "companies": [
     {
       "id": "1",
@@ -1506,12 +1506,18 @@
       "product": "30 Sundays Raises $6.7 Million Led by Bessemer Venture Partners to Expand AI-Powered Travel Platform - Indian Startup Times",
       "investors": "N/A",
       "metrics": {
-        "newsCount": 42,
+        "newsCount": 43,
         "newsRecency": "2026-07-21",
         "socialMentions": 5,
         "trafficGrowth": "待观察"
       },
       "news": [
+        {
+          "date": "2026-12-17",
+          "title": "Korea honors 37 tourism startups reshaping travel with AI, digital tech - The Korea Times",
+          "type": "product",
+          "source": "https://www.koreatimes.co.kr"
+        },
         {
           "date": "2026-12-02",
           "title": "Travel startup Away AI raises $1.1 million in seed round led by IndiaQuotient - The Economic Times",
@@ -1768,7 +1774,7 @@
       "website": "https://www.times.ai",
       "description": "30 Sundays Raises $6.7 Million Led by Bessemer Venture Partners to Expand AI-Powered Travel Platform - Indian Startup Times",
       "isNew": true,
-      "lastUpdated": "2026-12-03",
+      "lastUpdated": "2026-12-17",
       "_autoDiscovered": true,
       "founded": "2026-01-01"
     },
@@ -2771,6 +2777,36 @@
       "description": "AI ski coach startup Heygo",
       "isNew": true,
       "lastUpdated": "2026-12-15",
+      "_autoDiscovered": true,
+      "founded": "2026-01-01"
+    },
+    {
+      "id": "auto-820e3aebe786",
+      "name": "Cumbaya",
+      "type": "startup",
+      "location": "Unknown",
+      "stage": "Unknown",
+      "totalFunding": "N/A",
+      "product": "Belgian travel AI startup Cumbaya",
+      "investors": "N/A",
+      "metrics": {
+        "newsCount": 1,
+        "newsRecency": "2026-12-17",
+        "socialMentions": 5,
+        "trafficGrowth": "待观察"
+      },
+      "news": [
+        {
+          "date": "2026-12-17",
+          "title": "Belgian travel AI startup Cumbaya raises €1.5 million - Dealroom",
+          "type": "product",
+          "source": "https://app.dealroom.co"
+        }
+      ],
+      "website": "https://www.cumbaya.ai",
+      "description": "Belgian travel AI startup Cumbaya",
+      "isNew": true,
+      "lastUpdated": "2026-12-17",
       "_autoDiscovered": true,
       "founded": "2026-01-01"
     }
