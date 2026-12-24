@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-23",
-  "lastUpdated": "2026-12-23",
+  "version": "2026-12-24",
+  "lastUpdated": "2026-12-24",
   "companies": [
     {
       "id": "1",
@@ -2436,12 +2436,18 @@
       "product": "Melbourne startup Booked AI",
       "investors": "N/A",
       "metrics": {
-        "newsCount": 2,
+        "newsCount": 3,
         "newsRecency": "2024-11-14",
         "socialMentions": 5,
         "trafficGrowth": "待观察"
       },
       "news": [
+        {
+          "date": "2026-12-24",
+          "title": "AI booked every aspect of my trip to Puerto Rico. Here’s how it went. - San Juan Daily Star",
+          "type": "product",
+          "source": "https://www.sanjuandailystar.com"
+        },
         {
           "date": "2026-11-23",
           "title": "Mr & Mrs Smith Booked More Under Hyatt but Earned Less on Each Stay",
@@ -2458,7 +2464,7 @@
       "website": "https://www.booked.ai",
       "description": "Melbourne startup Booked AI",
       "isNew": true,
-      "lastUpdated": "2026-11-23",
+      "lastUpdated": "2026-12-24",
       "_autoDiscovered": true,
       "founded": "2026-01-01"
     },
