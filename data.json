@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-24",
-  "lastUpdated": "2026-12-24",
+  "version": "2026-12-25",
+  "lastUpdated": "2026-12-25",
   "companies": [
     {
       "id": "1",
@@ -2664,12 +2664,18 @@
       "product": "Flight booking startup Away AI",
       "investors": "N/A",
       "metrics": {
-        "newsCount": 5,
+        "newsCount": 6,
         "newsRecency": "2026-12-01",
         "socialMentions": 5,
         "trafficGrowth": "待观察"
       },
       "news": [
+        {
+          "date": "2026-12-01",
+          "title": "Away AI raises $1.1M seed to unlock India's offline travel inventory - Dealroom",
+          "type": "product",
+          "source": "https://app.dealroom.co"
+        },
         {
           "date": "2025-04-30",
           "title": "The future of AI in South African tourism: Insights from BBC travel presenter Rajan Datar - Getaway Magazine",
@@ -2704,7 +2710,7 @@
       "website": "https://www.away.ai",
       "description": "Flight booking startup Away AI",
       "isNew": true,
-      "lastUpdated": "2026-12-13",
+      "lastUpdated": "2026-12-25",
       "_autoDiscovered": true,
       "founded": "2026-01-01"
     },
