@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-28",
-  "lastUpdated": "2026-12-28",
+  "version": "2026-12-29",
+  "lastUpdated": "2026-12-29",
   "companies": [
     {
       "id": "1",
@@ -2232,12 +2232,18 @@
       "product": "Booking Holdings",
       "investors": "N/A",
       "metrics": {
-        "newsCount": 17,
+        "newsCount": 18,
         "newsRecency": "2026-10-14",
         "socialMentions": 5,
         "trafficGrowth": "待观察"
       },
       "news": [
+        {
+          "date": "2026-11-03",
+          "title": "Booking Holdings puts numbers behind AI assistant performance - PhocusWire",
+          "type": "product",
+          "source": "https://www.phocuswire.com"
+        },
         {
           "date": "2026-11-17",
           "title": "Booking Holdings' Vayo starts booking whole trips with AI agents, including on rival Expedia - MLQ.ai",
@@ -2344,7 +2350,7 @@
       "website": "https://www.holdings.ai",
       "description": "Booking Holdings",
       "isNew": true,
-      "lastUpdated": "2026-11-18",
+      "lastUpdated": "2026-12-29",
       "_autoDiscovered": true,
       "founded": "2026-01-01"
     },
